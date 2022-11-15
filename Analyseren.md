@@ -17,7 +17,7 @@ _gecategoriseerde screenshots_
 
 De plant-swap is een project wat op zichzelf staat, voor dit project is nog geen eigen huisstijl ontworpen/bedacht.
 Om meer duidelijk te krijgen over het ontwerp hebben wij als groep twee aparte style guidelines gemaakt, 
-Deze style guideslines zijn verstuurd naar de opdrachtgever om akkoord te krijgen hierover, zodat dit voor de opdrachtgever en voor ons als groep helder is. 
+Deze style guideslines zijn verstuurd naar de opdrachtgever om akkoord te krijgen, zodat de website guideline voor de opdrachtgever en voor ons als groep helder is. 
 
 _**Voorstel style guidelines 1:**_
 
