@@ -36,7 +36,7 @@ _**Voorstel style guideline 2:**_
 
 
 
-### Samenwerking
+## Samenwerking
 In Github heeft groepslid "Tolga" een repository aangemaakt met gecategoriseerde branches, zodat iedereen individueel aan 1 component kan werken. Vervolgens heeft groepslid "Rosa" de taakverdeling gemaakt. Onderstaand wordt de taakverdeling en deadline weergegeven, zodat iedereen individueel zijn planning kan voor voor zijn eigen component te bouwen. 
 
 
