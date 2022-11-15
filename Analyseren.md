@@ -12,9 +12,27 @@ _gecategoriseerde screenshots_
 
 <img width="451" alt="Screenshot 2022-11-15 at 12 17 26" src="https://user-images.githubusercontent.com/106346778/201906855-06d2615d-71c5-4b09-83dc-863f9e9ecc32.png">
 
-_Website Style Guidelines voorstellen_
 
-Om meer duidelijkheid te krijgen over het ontwerp hebben wij als groep twee aparte style guidelines gemaakt. Dit omdat de "plant-swap" een project is Deze styleguides zijn verstuurd naar de opdrachtgever, zodat de huisstijl voor iedereen helder  is. 
+_Website Style Guidelines voorstellen_
+De plant-swap is een project wat op zichzelf staat, voor dit project is nog geen eigen huisstijl ontworpen/bedacht.
+Om meer duidelijk te krijgen over het ontwerp hebben wij als groep twee aparte style guidelines gemaakt, 
+Deze style guideslines zijn verstuurd naar de opdrachtgever om akkoord te krijgen hierover, zodat dit voor de opdrachtgever en voor ons als groep helder is. 
+
+_** Voorstel style guidelines 1: **_
+
+
+_** Voorstel style guidelines 2: **_
+
+<img width="1075" alt="Screenshot 2022-11-15 at 12 37 49" src="https://user-images.githubusercontent.com/106346778/201910452-ac15b4f4-5fd8-4f40-9586-b7feacaa12b7.png">
+
+
+_Planning_
+
+
+
+
+
+
 
 
 
