@@ -26,7 +26,12 @@ _** Voorstel style guidelines 2: **_
 <img width="1075" alt="Screenshot 2022-11-15 at 12 37 49" src="https://user-images.githubusercontent.com/106346778/201910452-ac15b4f4-5fd8-4f40-9586-b7feacaa12b7.png">
 
 
-_Planning_
+### Samenwerking
+In Github heeft groepslid "Tolga" een repository aangemaakt met gecategoriseerde branches, zodat iedereen individueel aan 1 component kan werken. Vervolgens heeft groepslid "Rosa" de taakverdeling gemaakt. Onderstaand wordt de taakverdeling en deadline weergegeven, zodat iedereen individueel zijn planning kan voor voor zijn eigen component te bouwen. 
+
+
+<img width="442" alt="Screenshot 2022-11-15 at 13 00 45" src="https://user-images.githubusercontent.com/106346778/201914768-04a4341d-239c-432f-992e-19376374f61f.png">
+
 
 
 
