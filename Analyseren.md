@@ -1,6 +1,6 @@
 Tijdens de analysefase inventariseren wij als groep wat er moet gebeuren om een taak uit te voeren. Wij zijn begonnen met het uitvoeren van een interface audit waarin wij een gecategoriseerde screenshots hebben gemaakt van de componenten waaruit onze websites bestaan. 
 
-##Interface audit 
+## Interface audit 
 Tijdens het maken van de interface audit hebben wij "Figma" gebruikt om gecategoriseerde screenshots in te plaatsen. 
 Eerst heeft iedereen individueel screenshots gemaakt van ieder z'n eigen page. Vervolgens zijn de screenshots gecategoriseerde. 
 
