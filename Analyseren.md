@@ -28,6 +28,11 @@ _**Voorstel style guidelines 2:**_
 
 <img width="1075" alt="Screenshot 2022-11-15 at 12 37 49" src="https://user-images.githubusercontent.com/106346778/201910452-ac15b4f4-5fd8-4f40-9586-b7feacaa12b7.png">
 
+### Feedback
+<img width="755" alt="Screenshot 2022-11-15 at 13 05 47" src="https://user-images.githubusercontent.com/106346778/201916163-3e742104-e4c7-45a5-8729-ceac4607f150.png">
+<img width="898" alt="Screenshot 2022-11-15 at 13 05 20" src="https://user-images.githubusercontent.com/106346778/201916167-0a8fbc23-9c22-4b30-8b82-4fc03a2da5f7.png">
+
+
 
 ### Samenwerking
 In Github heeft groepslid "Tolga" een repository aangemaakt met gecategoriseerde branches, zodat iedereen individueel aan 1 component kan werken. Vervolgens heeft groepslid "Rosa" de taakverdeling gemaakt. Onderstaand wordt de taakverdeling en deadline weergegeven, zodat iedereen individueel zijn planning kan voor voor zijn eigen component te bouwen. 
