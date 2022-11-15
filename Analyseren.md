@@ -21,6 +21,8 @@ Deze style guideslines zijn verstuurd naar de opdrachtgever om akkoord te krijge
 
 _**Voorstel style guidelines 1:**_
 
+<img width="503" alt="Screenshot 2022-11-15 at 12 35 45" src="https://user-images.githubusercontent.com/106346778/201915324-70c5445e-b9a9-431e-9bb9-b6b36226c135.png">
+
 
 _**Voorstel style guidelines 2:**_
 
