@@ -5,9 +5,11 @@ Tijdens het maken van de interface audit hebben wij "Figma" gebruikt om gecatego
 Eerst heeft iedereen individueel screenshots gemaakt van ieder z'n eigen page. Vervolgens zijn de screenshots gecategoriseerde. 
 
 _individuele screenshots_
+
 <img width="698" alt="Screenshot 2022-11-15 at 12 12 04" src="https://user-images.githubusercontent.com/106346778/201905781-637a5a2c-393b-447a-8e70-f282d3a030b5.png">
 
 _gecategoriseerde screenshots_
+
 <img width="451" alt="Screenshot 2022-11-15 at 12 17 26" src="https://user-images.githubusercontent.com/106346778/201906855-06d2615d-71c5-4b09-83dc-863f9e9ecc32.png">
 
 
