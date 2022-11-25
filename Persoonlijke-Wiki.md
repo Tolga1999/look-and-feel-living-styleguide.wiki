@@ -18,7 +18,7 @@ _Hieronder de schetsen van de verschillende ideeën:_
 ## Bouwen
 
 ## Integreren
-De website staat live en is te bekijken via Github pages, link naar de website: [Buurtcampus Oost Living Styleguide](https://tolga1999.github.io/look-and-feel-living-styleguide/). Wij hebben gewerkt met Github en branches tijdens deze opdracht, wat heel handig bleek met een groep van 11 mensen. Zo hebbe we branches gemaakt, pull requesten gedaan en merge conflicten opgelost. Het kostte wat tijd om de integratiefase toe te passen maar in het algemeen ging het goed.
+De website staat live en is te bekijken via Github pages, link naar de website: [Buurtcampus Oost Living Styleguide](https://tolga1999.github.io/look-and-feel-living-styleguide/). Wij hebben gewerkt met Github en branches tijdens deze opdracht, wat heel handig bleek met een groep van 11 mensen. Zo hebben we branches gemaakt, pull requesten gedaan en merge conflicten opgelost. Het kostte wat tijd om de integratiefase toe te passen maar in het algemeen ging het wel goed.
 
 ## Testen
 Na de integratie is de website live getest en ook gepresenteerd aan onze opdrachtgever van Buurtcampus Oost.
