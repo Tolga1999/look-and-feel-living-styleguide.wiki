@@ -82,7 +82,7 @@ Na de integratie is de website live getest en ook gepresenteerd aan onze opdrach
 
 # Hoe vond ik het gaan?
 ## Wat ging goed
-Iedereen heeft lekker gewerkt aan zijn eigen taken en ook grotendeels opgeleverd. Al mijn teamgenoten waren bereid om meer te leren van Github zelf, uitgelegd door mij (over pushen, pullen, branches maken en pullrequesten). Wij hebben als team een mooie website gemaakt dat "deels" te gebruiken is.
+Iedereen heeft lekker gewerkt aan zijn eigen taken en ook grotendeels opgeleverd. Al mijn teamgenoten waren bereid om meer te leren over Github zelf, uitgelegd door mij (over pushen, pullen, branches maken en pullrequesten). Wij hebben als team een mooie website gemaakt dat "deels" te gebruiken is.
 
 ## Wat kon beter
 Code conventies waren een MUST, dit hebben wij niet gedaan. We kregen hierdoor problemen zoals (verschillende manieren van classes schrijven, inline CSS, dubbele code). Ik moest als "merger" meer strict zijn met de pull requesten, afspraken maken zoals "ik merge het niet als de code conventies niet toegepast zijn".
