@@ -91,3 +91,4 @@ Verdere punten wat ik niet fijn vond:
 
 - te grote groep (11 leden)
 - het werd soms een beetje chaotisch
+- te simpel nagedacht over de opdracht, het is heel moeilijk om een bruikbaar en correcte living styleguide te maken
