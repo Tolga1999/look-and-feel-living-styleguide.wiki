@@ -20,7 +20,7 @@ Ik kreeg de opdracht om het "opzetje" van de living styleguide te maken voor mij
 
 _Hieronder versie 0.5:_
 
-<img src="https://user-images.githubusercontent.com/112855878/203958049-44c13a85-ea5a-4aa2-a6c6-dcf38dd9b585.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/203958049-44c13a85-ea5a-4aa2-a6c6-dcf38dd9b585.png" width="75%">
 
 _Hieronder code van de "smooth behavior":_
 ``` CSS
@@ -72,7 +72,7 @@ Na versie 0.5 heeft Rosa mij geholpen met de nieuwe design van versie 1.0.
 
 _Hieronder een foto van versie 1.0:_
 
-<img src="https://user-images.githubusercontent.com/112855878/203959469-f95cbf34-e563-40f7-844b-4da7d4159ae7.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/203959469-f95cbf34-e563-40f7-844b-4da7d4159ae7.png" width="75%">
 
 ## Integreren
 De website staat live en is te bekijken via Github pages, link naar de website: [Buurtcampus Oost Living Styleguide](https://tolga1999.github.io/look-and-feel-living-styleguide/). Wij hebben gewerkt met Github en branches tijdens deze opdracht, wat heel handig bleek met een groep van 11 mensen. Zo hebben we branches gemaakt, pull requesten gedaan en merge conflicten opgelost. Het kostte wat tijd om de integratiefase toe te passen maar in het algemeen ging het wel goed.
