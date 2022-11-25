@@ -21,6 +21,6 @@ _Hieronder de schetsen van de verschillende ideeën:_
 De website staat live en is te bekijken via Github pages, link naar de website: [Buurtcampus Oost Living Styleguide](https://tolga1999.github.io/look-and-feel-living-styleguide/)
 
 ## Testen
-De styleguide werkt en is gepresenteerd aan de buurtcampus.
+Na de integratie is de website live gezet en ook gepresenteerd aan onze opdrachtgever van Buurtcampus Oost.
 
 ## Hoe vond ik het gaan?
