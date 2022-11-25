@@ -16,6 +16,56 @@ _Hieronder de schetsen van de verschillende ideeën:_
 <img src="https://user-images.githubusercontent.com/112855878/203876463-42737738-15e5-42c8-a1cc-9b275658fca7.png" width="22.5%">
 
 ## Bouwen
+Ik kreeg de opdracht om het "opzetje" van de living styleguide te maken voor mijn teamgenoten, ik heb een eerste versie gemaakt en dit gepushed in 2-3 uurtjes. Dit heb ik snel gedaan zodat mijn teamgenoten het opzetje konden pullen en aan de slag konden met zijn/haar eigen opdracht. Ik heb een fixed navigation rechts met buttons die naar de headers scrollen met een "smooth" behavior, de website is een one page geworden.
+
+_Hieronder versie 0.5:_
+![versie1livingstyleguide](https://user-images.githubusercontent.com/112855878/203958049-44c13a85-ea5a-4aa2-a6c6-dcf38dd9b585.png)
+
+_Hieronder code van de "smooth behavior":_
+``` CSS
+html {
+  /* padding-top toegevoegd door de fixed header (het valt er anders achter) */
+  scroll-padding-top: 13vh;
+  scroll-behavior: smooth;
+}
+```
+
+_Hieronder code van de fixed navigatie pagina:_
+``` CSS
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+  background-color: #333467;
+  width: 20%;
+  height: 100%;
+  border-right: #F26F21 solid 5px;
+  padding-top: 50px;
+  color: white;
+}
+
+nav li {
+  list-style-type: none;
+  padding-top: 1vh;
+}
+ 
+nav li a {
+  font-size: 1rem;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: light;
+  align-self: flex-start;
+  display: block;
+  padding: 10px 60px 10px 10px;
+}
+ 
+.active {
+  color: white;
+  background-color: #9191ae;
+  border-radius: 5px;
+}
+```
 
 ## Integreren
 De website staat live en is te bekijken via Github pages, link naar de website: [Buurtcampus Oost Living Styleguide](https://tolga1999.github.io/look-and-feel-living-styleguide/). Wij hebben gewerkt met Github en branches tijdens deze opdracht, wat heel handig bleek met een groep van 11 mensen. Zo hebben we branches gemaakt, pull requesten gedaan en merge conflicten opgelost. Het kostte wat tijd om de integratiefase toe te passen maar in het algemeen ging het wel goed.
