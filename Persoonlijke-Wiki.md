@@ -86,3 +86,8 @@ Iedereen heeft lekker gewerkt aan zijn eigen taken en ook grotendeels opgeleverd
 
 ## Wat kon beter
 Code conventies waren een MUST, dit hebben wij niet gedaan. We kregen hierdoor problemen zoals (verschillende manieren van classes schrijven, inline CSS, dubbele code). Ik moest als "merger" meer strict zijn met de pull requesten, afspraken maken zoals "ik merge het niet als de code conventies niet toegepast zijn".
+
+Verdere punten wat ik niet fijn vond:
+
+- te grote groep (11 leden)
+- het werd soms een beetje chaotisch
